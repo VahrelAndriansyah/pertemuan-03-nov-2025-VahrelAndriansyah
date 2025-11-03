@@ -1,0 +1,24 @@
+{
+  "name": "pertemuan-03-nov-2025-vahrelandriansyah",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VahrelAndriansyah/pertemuan-03-nov-2025-VahrelAndriansyah.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/VahrelAndriansyah/pertemuan-03-nov-2025-VahrelAndriansyah/issues"
+  },
+  "homepage": "https://github.com/VahrelAndriansyah/pertemuan-03-nov-2025-VahrelAndriansyah#readme"
+"description": "",
+"type": "module"
+
+}
+
